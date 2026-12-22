@@ -11,7 +11,7 @@ import os, sys, optparse
 # I found canonical.py in RichardGoodrich's BigSdk package downloaded from here:
 # https://www.dropbox.com/scl/fo/usiwk90hd14b405ry2h9y/h?rlkey=tn0oygefkwmi5g3lnlfxsjtyq&dl=0
 #
-# In http://forum.enjoysudoku.com/minimal-lexographic-sudoku-string-help-t42404.html#p344128
+# In https://forum.sudoked.com/minimal-lexographic-sudoku-string-help-t42404.html#p344128
 # RichardGoodrich wrote:
 #   'SO, on "canonical.py" I got that maybe 10 years ago from a very bright German fellows named Moritz Lentz.'
 #   'I have not been back in contact since.'
